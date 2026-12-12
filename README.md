@@ -1,5 +1,30 @@
 # dsh-plugin-rea
 
+> ## ⚠️ No longer maintained
+>
+> **This project is no longer maintained as of 2026-12-12. It receives no further updates,
+> bug fixes or security responses. The repository stays online and readable; it is not
+> being archived, so the history, the issues and the existing discussion remain available.**
+>
+> The last release is **2.0.18** (2026-11-13). It still installs and still works — it will
+> simply not change again. If you keep using it, pin it exactly:
+>
+> ```
+> dsh plugin --profile <profile> add github:czcdr/dsh-plugin-rea#v2.0.18
+> ```
+>
+> The npm package is deprecated, so `npm install` prints a warning pointing at this notice.
+> Nothing in the package expires: the pinned components (Node 24.22.1, Temurin JDK 21,
+> Ghidra 12.1.4, apktool 3.0.3, jadx 0.7.1, REA 6.8.0) are still fetched from their
+> upstreams and still hash-checked on the way in.
+>
+> **What that means if something breaks:** there will be no fix from this repository. The
+> two open items were left explicitly, not forgotten — `rea-agents` 6.9.0 was not adopted
+> because it bundles its dependencies, which defeats the `overrides` that hold
+> `minimatch` above `GHSA-g3hv-75wg-m249`; and the macOS CI workflow never landed because
+> no `macos-14` runner could be scheduled. Both are written up in
+> [CHANGELOG.md](CHANGELOG.md).
+
 [![npm version](https://img.shields.io/npm/v/dsh-plugin-rea?style=flat-square&color=cb3837)](https://www.npmjs.com/package/dsh-plugin-rea)
 
 **English** · [简体中文](README.zh-CN.md)

@@ -1,5 +1,26 @@
 # dsh-plugin-rea
 
+> ## ⚠️ 已停止维护
+>
+> **本项目自 2026-12-12 起停止维护，此后不再提供更新、缺陷修复或安全响应。仓库继续在线可读，
+> 不归档——提交历史、issue 与既有讨论都保留下来。**
+>
+> 最后一个版本是 **2.0.18**（2026-11-13），它仍然能装、仍然能用，只是不会再变。若要继续使用，
+> 请精确钉住版本：
+>
+> ```
+> dsh plugin --profile <profile> add github:czcdr/dsh-plugin-rea#v2.0.18
+> ```
+>
+> npm 包已标记为弃用（deprecated），所以 `npm install` 会打印一条指回本公告的警告。包内没有任何东西
+> 会过期：钉死的组件（Node 24.22.1、Temurin JDK 21、Ghidra 12.1.4、apktool 3.0.3、jadx 0.7.1、
+> REA 6.8.0）仍从各自上游获取，并在落盘前照常做哈希校验。
+>
+> **出问题时意味着什么：** 本仓库不会再给修复。两件遗留事项是**有意留下的，不是忘了**——
+> `rea-agents` 6.9.0 未采纳，因为它把依赖打包进 tarball，会让压制 `minimatch` 在
+> `GHSA-g3hv-75wg-m249` 之上的 `overrides` 失效；macOS 的 CI workflow 最终没有落地，因为
+> 始终分配不到 `macos-14` runner。两者的完整记录都在 [CHANGELOG.md](CHANGELOG.md) 里。
+
 [![npm version](https://img.shields.io/npm/v/dsh-plugin-rea?style=flat-square&color=cb3837)](https://www.npmjs.com/package/dsh-plugin-rea)
 
 [English](README.md) · **简体中文**
